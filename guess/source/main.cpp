@@ -1,32 +1,13 @@
-#include <3ds.h>
-
-#include <cstddef>
-#include <cstdio>
-#include <cstdlib>
-#include <iostream>
-#include <iterator>
+#include "core.hpp"
 
 
 #define NMAX 3000
 
-void crealScr() {
-
-    printf("\x1b[2J");
-    printf("\x1b[H");
-}
-
-typedef struct {
-
-    s16 x;
-    s16 y;
-
-} posis;
 
 int main() {
 
-    srand(time(NULL));
 
-    int number = rand() % NMAX;
+    int number = genNumber(NMAX);
     int j = 0;
 
     PrintConsole top;
